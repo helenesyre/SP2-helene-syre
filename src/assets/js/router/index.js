@@ -19,9 +19,13 @@ export function router() {
 
     if (route) {
       document.title = route.title || 'Nudge';
-      app.innerHTML = loader();
-      const content = await route.view();
-      app.innerHTML = content;
+      try {
+        app.innerHTML = loader();
+        const content = await route.view();
+        app.innerHTML = content;
+      } catch (error) {
+        app.innerHTML = pageNotFound();
+      }
     } else {
       app.innerHTML = pageNotFound();
     }
