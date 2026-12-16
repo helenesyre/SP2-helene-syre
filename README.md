@@ -175,4 +175,4 @@ In the project directory, you can run:
 
 ## Contact
 
-Helene Syre - [@syre_design](https://www.instagram.com/syre_design/) - syrehelene@gmail.com - [Linkedin](https://www.linkedin.com/in/helene-syre/) - [Portfolio](https://helenesyre.github.io/portfolio/#/)
+Helene Syre - [@syre_design](https://www.instagram.com/syre_design/) - syrehelene@gmail.com - [Linkedin](https://www.linkedin.com/in/helene-syre/) - [Portfolio](https://www.helenesyre.no/)
