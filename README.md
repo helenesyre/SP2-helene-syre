@@ -173,6 +173,10 @@ In the project directory, you can run:
 
 ---
 
+## Changes since first delivery
+
+I focused on improving an error handling for my route.view(). Previously, if getListingById() could fail unexpectedly, view() would throw an error and break the router. Now, by wrapping it in a try/catch block, I can handle potential failures more gracefully and redirect the user to the 404 page.
+
 ## Contact
 
 Helene Syre - [@syre_design](https://www.instagram.com/syre_design/) - syrehelene@gmail.com - [Linkedin](https://www.linkedin.com/in/helene-syre/) - [Portfolio](https://www.helenesyre.no/)
